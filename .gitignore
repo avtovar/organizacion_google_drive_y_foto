@@ -1,0 +1,20 @@
+# Credenciales de Google (¡No subir al repo!)
+credentials.json
+token.json
+token_fotos.json
+
+# Archivos de reporte y salida
+reporte_descarga.txt
+reporte_fotos.txt
+reporte_organizacion.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Windows
+thumbs.db
+desktop.ini
